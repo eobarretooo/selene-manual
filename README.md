@@ -1,0 +1,16 @@
+# Selene S.A.
+
+**Selene S.A.** é um jogo para Discord: você é contratado pela empresa que limpa a Lua. Varre a poeira, vende, compra ferramentas melhores e, aos poucos, tem veículos, fábricas e robôs trabalhando por você.
+
+Cada mês é uma **temporada**: no dia 1 todo mundo recomeça do zero, e os melhores do ranking ganham títulos que ficam para sempre.
+
+## Por onde começar
+
+* **Quero jogar:** vá para [Primeiros passos](jogadores/00-primeiros-passos.md).
+* **Quero o bot no meu servidor:** vá para [Adicionar o bot](administradores/01-adicionar.md).
+
+## Adicionar o bot
+
+[**Clique aqui para adicionar a Selene S.A. ao seu servidor**](https://discord.com/oauth2/authorize?client_id=1578441380118921246&permissions=268815360&scope=bot+applications.commands)
+
+Dentro do jogo, o comando **/manual** abre este mesmo manual em páginas, direto no Discord.
