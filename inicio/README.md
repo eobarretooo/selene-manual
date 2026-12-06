@@ -6,8 +6,8 @@ Cada mês é uma **temporada**: no dia 1 todo mundo recomeça do zero, e os melh
 
 ## Por onde começar
 
-* **Quero jogar:** vá para **Primeiros passos**, na aba **Jogadores**.
-* **Quero o bot no meu servidor:** vá para **Adicionar o bot**, na aba **Administradores**.
+* **Quero jogar:** vá para [Primeiros passos](https://selene-s-a.gitbook.io/selene-s.a.-docs/jogadores).
+* **Quero o bot no meu servidor:** vá para [Adicionar o bot](https://selene-s-a.gitbook.io/selene-s.a.-docs/administradores).
 
 ## Adicionar o bot
 
