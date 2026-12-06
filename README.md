@@ -6,8 +6,8 @@ Cada mês é uma **temporada**: no dia 1 todo mundo recomeça do zero, e os melh
 
 ## Por onde começar
 
-* **Quero jogar:** vá para [Primeiros passos](jogadores/00-primeiros-passos.md).
-* **Quero o bot no meu servidor:** vá para [Adicionar o bot](administradores/01-adicionar.md).
+* **Quero jogar:** vá para [Primeiros passos](jogadores/README.md).
+* **Quero o bot no meu servidor:** vá para [Adicionar o bot](administradores/README.md).
 
 ## Adicionar o bot
 
