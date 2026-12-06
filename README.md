@@ -11,6 +11,6 @@ Cada mês é uma **temporada**: no dia 1 todo mundo recomeça do zero, e os melh
 
 ## Adicionar o bot
 
-[**Clique aqui para adicionar a Selene S.A. ao seu servidor**](https://discord.com/oauth2/authorize?client_id=1578441380118921246&permissions=268815360&scope=bot+applications.commands)
+[**Clique aqui para adicionar a Selene S.A. ao seu servidor**](https://discord.com/oauth2/authorize?client_id=1578441380118921246&permissions=2251800082500608&scope=bot+applications.commands)
 
 Dentro do jogo, o comando **/manual** abre este mesmo manual em páginas, direto no Discord.

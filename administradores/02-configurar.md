@@ -3,7 +3,9 @@
 ## /config
 Só quem tem a permissão **Gerenciar servidor** vê esse comando.
 
-Ele abre um painel para escolher o **canal do jogo**:
+Ele abre um painel para escolher o **canal do jogo**. Ao escolher, o bot manda lá a mensagem **Como jogar** e fixa. Se ela já estiver fixada, ele não manda de novo.
+
+O canal do jogo:
 
 * É onde se joga: fora dele, o bot responde pedindo para jogar lá.
 * É onde sai o **feed de conquistas** (tesouros, zonas novas, medalhas, quem está em 1º).

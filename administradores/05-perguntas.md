@@ -12,7 +12,7 @@ Use `/admin compensar`. O valor não conta para o ranking, então não dá vanta
 Use `/admin bloquear`. O membro para de jogar e sai do ranking. Para liberar, `/admin desbloquear`.
 
 ## Os jogadores novos não sabem jogar
-Fixe a mensagem de "Como jogar" no canal do jogo e mande quem chega usar `/manual`. Quem marca o bot sem nunca ter jogado também recebe o passo a passo.
+O "Como jogar" fica fixado no canal do jogo desde o `/config`. Se ele sumiu, escolha o canal de novo no `/config` que o bot manda outra. Mande também quem chega usar `/manual`. Quem marca o bot sem nunca ter jogado também recebe o passo a passo.
 
 ## Quando a temporada acaba?
 No dia 1 de cada mês, à meia-noite (horário de Brasília). O resultado sai no canal do jogo.
